@@ -62,14 +62,3 @@ Para parar e remover o container do banco de dados:
 ```bash
 docker-compose down -v
 ```
-
-## 📌 Melhorias Futuras
-
-
-## 👨‍💻 Contribuidores
-- **Ana Paula Lima dos Santos** - Desenvolvedora Backend
-- **Álex Micaela de Oliveira Fidelis** - Desenvolvedora Frontend
-- **Guilherme Araújo Matos** - Desenvolvedor Backend
-- **Juan Gabriel Gonçalves Dias** - Desenvolvedor Frontend
-- **Luiz Carlos Abrantes Xavier** - Especialista em NLP
-- **Welbber Vital Porto** - Scrum Master & Desenvolvedor Backend
