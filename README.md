@@ -2,8 +2,7 @@
 
 ## 📌 Visão Geral
 MedCom é um **sistema de gerenciamento de prescrições médicas** desenvolvido para auxiliar pediatras no cálculo de 
-dosagens, identificação de interações medicamentosas e geração eficiente de receitas. O sistema funciona c
-omo uma **extensão de navegador** e integra-se com sistemas hospitalares.
+dosagens, identificação de interações medicamentosas e geração eficiente de receitas. O sistema funciona como uma **extensão de navegador**.
 
 ## 🚀 Tecnologias Utilizadas
 - **Backend:** Java, Spring Boot (Spring MVC, Spring Web, Spring Data JPA, Spring Security)
