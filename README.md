@@ -2,7 +2,8 @@
 
 ## 📌 Visão Geral
 MedCom é um **sistema de gerenciamento de prescrições médicas** desenvolvido para auxiliar pediatras no cálculo de 
-dosagens, identificação de interações medicamentosas e geração eficiente de receitas. O sistema funciona como uma **extensão de navegador**.
+dosagens, identificação de interações medicamentosas e geração eficiente de receitas. O sistema funciona c
+omo uma **extensão de navegador** e integra-se com sistemas hospitalares.
 
 ## 🚀 Tecnologias Utilizadas
 - **Backend:** Java, Spring Boot (Spring MVC, Spring Web, Spring Data JPA, Spring Security)
@@ -62,3 +63,14 @@ Para parar e remover o container do banco de dados:
 ```bash
 docker-compose down -v
 ```
+
+## 📌 Melhorias Futuras
+
+
+## 👨‍💻 Contribuidores
+- **Ana Paula Lima dos Santos** - Desenvolvedora Backend
+- **Álex Micaela de Oliveira Fidelis** - Desenvolvedora Frontend
+- **Guilherme Araújo Matos** - Desenvolvedor Backend
+- **Juan Gabriel Gonçalves Dias** - Desenvolvedor Frontend
+- **Luiz Carlos Abrantes Xavier** - Especialista em NLP
+- **Welbber Vital Porto** - Scrum Master & Desenvolvedor Backend
